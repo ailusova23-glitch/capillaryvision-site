@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CapillaryVision-Pulse — скринінг мікроциркуляції та лінза PLA Slider-Clip</title>
+  <meta name="description" content="Веб-додаток CapillaryVision-Pulse для аналізу мікроциркуляції, приклади інтерфейсу та замовлення адаптера-лінзи PLA Slider-Clip для смартфона." />
+  <meta name="robots" content="index, follow" />
+  <style>
+    :root {
+      --bg: #16060b;
+      --surface: #240912;
+      --card: #2f0d18;
+      --accent: #e11d48;
+      --accent-hover: #fb7185;
+      --text: #fff1f2;
+      --muted: #fda4af;
+      --border: rgba(251, 113, 133, 0.25);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, var(--surface), var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 12px 0 32px; flex-wrap: wrap; }
+    .brand { font-weight: 700; font-size: 1.2rem; letter-spacing: 0.02em; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      margin-bottom: 28px;
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.15; margin-bottom: 14px; }
+    h2 { font-size: 1.4rem; margin-bottom: 14px; }
+    p { color: var(--muted); margin-bottom: 16px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .btn-primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn-primary:hover { background: var(--accent-hover); color: #16060b; }
+    .btn-secondary { background: transparent; color: var(--text); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .shot {
+      aspect-ratio: 16 / 10;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      background: rgba(0, 0, 0, 0.2);
+    }
+    .price { font-size: 1.5rem; font-weight: 700; color: #fff; margin: 10px 0 14px; }
+    .disclaimer {
+      font-size: 0.9rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">CapillaryVision-Pulse</div>
+      <a class="btn btn-secondary" href="https://ailusova23-glitch.github.io/" target="_blank" rel="noopener">Відкрити додаток</a>
+    </header>
+
+    <section class="hero">
+      <h1>Скринінг мікроциркуляції зі смартфона</h1>
+      <p>Проєкт поєднує веб-додаток CapillaryVision-Pulse та оптичний адаптер PLA Slider-Clip для зручнішої зйомки.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://ailusova23-glitch.github.io/" target="_blank" rel="noopener">Перейти до додатку</a>
+        <a class="btn btn-secondary" href="#order">Замовити лінзу</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Скріншоти інтерфейсу</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="shot">Скріншот 1 — головний екран</div>
+          <p>Замініть цей блок на <code>&lt;img src="shot1.png" alt="Головний екран CapillaryVision-Pulse"&gt;</code>.</p>
+        </div>
+        <div class="card">
+          <div class="shot">Скріншот 2 — аналіз відео</div>
+          <p>Додайте скріншот процесу зйомки або зчитування пульсової хвилі.</p>
+        </div>
+        <div class="card">
+          <div class="shot">Скріншот 3 — звіт</div>
+          <p>Покажіть приклад результату після обробки кадру.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="order" class="card">
+      <h2>Лінза / адаптер PLA Slider-Clip</h2>
+      <p>Кріплення для смартфона, розроблене під проєкт CapillaryVision-Pulse. Замовлення оформлюється через коротку форму.</p>
+      <div class="price">Ціна уточнюється</div>
+      <a class="btn btn-primary" href="YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener">Оформити замовлення через Google-форму</a>
+    </section>
+
+    <footer class="disclaimer">
+      <p><strong>Дисклеймер:</strong> CapillaryVision-Pulse є інструментом для скринінгу та демонстрації і не замінює медичну діагностику або консультацію лікаря.</p>
+      <p>Контакти: <a href="mailto:ailusova23@gmail.com" style="color:#fff;">ailusova23@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
